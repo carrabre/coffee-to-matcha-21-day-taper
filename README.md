@@ -36,6 +36,8 @@ All interactive tools run free in your browser (no login required):
 - **Japanese Tea Caffeine Calculator:** [prefecturestea.com/japanese-tea-caffeine-calculator](https://www.prefecturestea.com/japanese-tea-caffeine-calculator)
 - **Matcha & Matcha Latte Ratio Calculator:** [prefecturestea.com/matcha-ratio-calculator](https://www.prefecturestea.com/matcha-ratio-calculator)
 - **Japanese Tea Brew Calculator & Multi-Steep Timer:** [prefecturestea.com/japanese-tea-brew-calculator](https://www.prefecturestea.com/japanese-tea-brew-calculator)
+- **Daily Caffeine Higher or Lower — Zero-Kanji 5-Round Game:** [prefecturestea.com/daily-caffeine-quiz](https://www.prefecturestea.com/daily-caffeine-quiz)
+- **All 13 Free Tools & Zero-Tracking Embeds:** [prefecturestea.com/japanese-tea-tools](https://www.prefecturestea.com/japanese-tea-tools)
 
 | Repository | Format & Deliverables | Interactive Companion |
 | :--- | :--- | :--- |
