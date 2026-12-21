@@ -59,3 +59,9 @@ All interactive tools run free in your browser (no login required):
 
 - *Caffeine estimates vary by roast, cultivar, steep time, and cup size. The FDA cites 400 mg/day for most healthy adults; individual sensitivity varies. Consult a clinician if pregnant, nursing, or managing health/medication needs. Planning aid only — not medical advice.*
 - Released under [CC BY 4.0](LICENSE) — attribution to [Prefectures](https://www.prefecturestea.com).
+
+---
+
+## Taste Single-Prefecture Japanese Tea
+
+Maintained by [Prefectures Tea](https://www.prefecturestea.com). Compare deep-steamed Fukuoka sencha and Miyazaki Nichinan-Midori side by side with our [Japanese Tea Samplers & Starter Kits](https://www.prefecturestea.com/japanese-tea-sampler) (standard US shipping included), or request café/restaurant trade pricing on our [Wholesale Japanese Green Tea](https://www.prefecturestea.com/wholesale) desk.
