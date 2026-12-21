@@ -9,6 +9,8 @@ Free printable 21-day habit tracker, visual checklist, and USDA/MEXT/MAFF caffei
 - **Download 1080×1350 visual checklist:** [`new-year-matcha-taper-checklist-1080x1350.png`](https://github.com/carrabre/coffee-to-matcha-21-day-taper/releases/download/v1.0.0/new-year-matcha-taper-checklist-1080x1350.png)
 - **Customize your own 1–8 cup taper & `.ics` calendar reminders:** [Coffee-to-Matcha Switch Planner](https://www.prefecturestea.com/coffee-to-matcha-switch-planner)
 - **Model your caffeine clearance & bedtime cutoff:** [Caffeine Half-Life & Sleep Cutoff Calculator](https://www.prefecturestea.com/caffeine-half-life-calculator)
+- **Compare matcha with coffee side by side:** [Japanese Tea Comparisons](https://www.prefecturestea.com/japanese-tea-comparisons)
+- **Matcha grades, ratios, caffeine and recipes:** [Japanese Matcha Guide](https://www.prefecturestea.com/japanese-matcha-guide)
 
 ![21-Day Coffee-to-Matcha Switch Checklist](assets/new-year-matcha-taper-checklist-1080x1350.png)
 
