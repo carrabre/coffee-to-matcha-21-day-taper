@@ -1,0 +1,34 @@
+{
+  "profile": "tabular-data-package",
+  "name": "coffee-to-matcha-21-day-taper",
+  "title": "21-Day Coffee-to-Matcha Taper Plan & Caffeine Reference Dataset",
+  "description": "Source-cited caffeine reference table (USDA SR28, MEXT, MAFF) paired with a 21-day coffee-to-matcha step-down tracker PDF and visual checklist.",
+  "homepage": "https://www.prefecturestea.com/coffee-to-matcha-switch-planner",
+  "version": "1.0.0",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Prefectures Tea Coffee-to-Matcha Switch Planner",
+      "path": "https://www.prefecturestea.com/coffee-to-matcha-switch-planner"
+    },
+    {
+      "title": "Japan MAFF Caffeine in Foods Reference",
+      "path": "https://www.maff.go.jp/j/syouan/seisaku/risk_analysis/priority/hazard_chem/caffeine.html"
+    }
+  ],
+  "resources": [
+    {
+      "name": "caffeine-reference-csv",
+      "path": "data/caffeine-reference.csv",
+      "title": "Estimated caffeine (mg) across coffee, matcha, sencha, hojicha, and espresso servings",
+      "format": "csv",
+      "mediatype": "text/csv"
+    }
+  ]
+}
